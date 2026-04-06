@@ -76,7 +76,7 @@ export default function Home() {
   const sendToWhatsApp = () => {
     const orderDetails = cart.map(item => `• ${item.qty} x ${item.name} (₦${item.price.toLocaleString()})`).join('\n');
     const message = `*NEW ORDER - ZYNAVA*\n\n*Customer:* ${customer.name}\n*Address:* ${customer.address}\n\n*Items:*\n${orderDetails}\n\n*Total: ₦${cartTotal.toLocaleString()}*`;
-    window.open(`https://wa.me/234XXXXXXXXXX?text=${encodeURIComponent(message)}`); // Put your WhatsApp number here
+    window.open(`https://wa.me/2348123000419?text=${encodeURIComponent(message)}`); // Put your WhatsApp number here
   };
 
   return (
@@ -88,24 +88,25 @@ export default function Home() {
              
              <div className="flex flex-col gap-2 w-full sm:w-auto">
                 <input 
-                  placeholder="Distributor Name" 
-                  className="p-4 rounded-2xl bg-slate-50 outline-none focus:ring-2 focus:ring-blue-400 font-bold"
+                  placeholder="Distributor Name"
+                  className="p-4 rounded-2xl bg-white border border-slate-200 text-slate-900 outline-none focus:ring-2 focus:ring-blue-500"
                   value={customer.name}
                   onChange={(e) => setCustomer({...customer, name: e.target.value})}
-                />
+/>
+ 
                 <input 
-                  placeholder="Delivery Address" 
-                  className="p-4 rounded-2xl bg-slate-50 outline-none focus:ring-2 focus:ring-blue-400 font-bold"
+                  placeholder="Delivery Address"
+                  className="p-4 rounded-2xl bg-white border border-slate-200 text-slate-900 outline-none focus:ring-2 focus:ring-blue-500"
                   value={customer.address}
                   onChange={(e) => setCustomer({...customer, address: e.target.value})}
-                />
+/>
              </div>
           </div>
 
           <input
             type="text"
             placeholder="Quick search products..."
-            className="w-full mt-6 p-5 rounded-3xl bg-white shadow-sm outline-none border-2 border-transparent focus:border-blue-500 text-lg"
+            className="p-4 rounded-2xl bg-white border border-slate-200 text-slate-900 outline-none focus:ring-2 focus:ring-blue-500"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
           />

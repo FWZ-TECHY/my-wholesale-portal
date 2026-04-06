@@ -142,7 +142,7 @@ export default function Home() {
                     <input 
                       type="number"
                       placeholder="Qty"
-                      className="w-full p-3 rounded-xl bg-slate-50 font-black text-lg outline-none focus:bg-white focus:ring-2 focus:ring-blue-400"
+                      className="w-full p-3 rounded-x1 bg-white border-slate-300 text-slate-900 font-bold placeholder-slate-400 outline-none focus:border-blue-500"
                       value={cartItem ? cartItem.qty : ""}
                       onChange={(e) => updateQuantity(item, e.target.value)}
                     />

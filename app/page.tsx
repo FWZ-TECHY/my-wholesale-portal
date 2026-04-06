@@ -89,14 +89,14 @@ export default function Home() {
              <div className="flex flex-col gap-2 w-full sm:w-auto">
                 <input 
                   placeholder="Distributor Name"
-                  className="p-4 rounded-2xl bg-white border border-slate-200 text-slate-900 outline-none focus:ring-2 focus:ring-blue-500"
+                  className="p-4 rounded-2xl bg-gray-100 border-2 border-gray-300 text-black placeholder-gray-500 w-full outline-none focus:border-blue-500"
                   value={customer.name}
                   onChange={(e) => setCustomer({...customer, name: e.target.value})}
                 />
  
                 <input 
                   placeholder="Delivery Address"
-                  className="p-4 rounded-2xl bg-white border border-slate-200 text-slate-900 outline-none focus:ring-2 focus:ring-blue-500"
+                  className="p-4 rounded-2xl bg-gray-100 border-2 border-gray-300 text-black placeholder-gray-500 w-full outline-none focus:border-blue-500"
                   value={customer.address}
                   onChange={(e) => setCustomer({...customer, address: e.target.value})}
                 />

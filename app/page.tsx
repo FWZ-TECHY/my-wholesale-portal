@@ -92,14 +92,14 @@ export default function Home() {
                   className="p-4 rounded-2xl bg-white border border-slate-200 text-slate-900 outline-none focus:ring-2 focus:ring-blue-500"
                   value={customer.name}
                   onChange={(e) => setCustomer({...customer, name: e.target.value})}
-/>
+                />
  
                 <input 
                   placeholder="Delivery Address"
                   className="p-4 rounded-2xl bg-white border border-slate-200 text-slate-900 outline-none focus:ring-2 focus:ring-blue-500"
                   value={customer.address}
                   onChange={(e) => setCustomer({...customer, address: e.target.value})}
-/>
+                />
              </div>
           </div>
 

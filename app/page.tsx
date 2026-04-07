@@ -81,14 +81,14 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-slate-50 pb-40">
-      <div className="max-w-7x1 mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <header className="mb-10">
           <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-6 mb-8">
              <h1 className="text-5xl font-black text-slate-900 tracking-tighter">ZYNAVA<span className="text-blue-600">.</span></h1>
              
              <div className="flex flex-col gap-2 w-full sm:w-auto">
                 <input 
-                  placeholder="Distributor Name"
+                  placeholder="Customer Name"
                   className="p-4 rounded-2xl bg-gray-100 border-2 border-gray-300 text-black placeholder-gray-500 w-full outline-none focus:border-blue-500"
                   value={customer.name}
                   onChange={(e) => setCustomer({...customer, name: e.target.value})}
